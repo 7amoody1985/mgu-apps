@@ -4,9 +4,9 @@
       "id": "mdq_heritage",
       "kind": "app",
       "title": "Heritage Cluster (experimental)",
-      "description": "Classic BMW instrument clusters on your car's digital cluster, in place of the stock dials: the E-series analogue cluster (X5 E53, 5 Series E39), the F-series digital display (X5 F15, X6 F16, 5 Series F10, 7 Series F01) in Comfort and Sport, and the F-series M analogue cluster (M3 F80, M4 F82), by night, by day or following the car's lights. For any iDrive 7 car with the 12.3-inch cluster. New in 0.3.4: all three clusters redrawn closer to the real ones, steadier and quicker needles, and the cluster is given back once the car is parked and empty, so the car can sleep. 0.3.2 worked on a G05 X5; 0.3.4 is not yet tried in a car, so try it parked first. Provided as is, without warranty.",
+      "description": "Classic BMW instrument clusters on your car's digital cluster, in place of the stock dials: the E-series analogue cluster (X5 E53, 5 Series E39), the F-series digital display (X5 F15, X6 F16, 5 Series F10, 7 Series F01) in Comfort and Sport, and the F-series M analogue cluster (M3 F80, M4 F82), by night, by day or following the car's lights. For any iDrive 7 car with the 12.3-inch cluster. New in 0.3.5: the F-series display redrawn from photos of the real one, white by day and orange at night, with the gear, and a test setting (off by default) that lets the cluster move the needles itself. Since 0.3.4 the needles are steadier and the cluster is given back once the car is parked and empty, so the car can sleep. 0.3.2 worked on a G05 X5; 0.3.5 is not yet tried in a car, so try it parked first. Provided as is, without warranty.",
       "author": "7amoody1985",
-      "version": "0.3.4",
+      "version": "0.3.5",
       "requires": {
         "cluster-render": "0.8.18"
       },
